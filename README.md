@@ -2,68 +2,38 @@
 
 # Allen Joshua M. J.
 
-**Quantum Mechanics · Java · Data Structures & Algorithms**
+**Application Engineer · Full-Stack, Backend Systems & Automation**
 
-[![GitHub](https://img.shields.io/badge/GitHub-allenjoshuamj-181717?style=flat-square&logo=github)](https://github.com/allenjoshuamj)
-![Profile Views](https://komarev.com/ghpvc/?username=allenjoshuamj&label=Profile%20Views&color=0e75b6&style=flat-square)
-
-</div>
-
----
-
-## About
-
-I am a developer with a strong interest in the intersection of physics and computer science. My focus is on building a solid foundation in Java and algorithmic problem solving, while exploring the principles of quantum mechanics and their computational implications.
-
-- Studying quantum mechanics: superposition, entanglement, and the foundations of quantum computing
-- Developing proficiency in Java and object-oriented design
-- Practicing data structures and algorithms for efficient problem solving
-- Currently building [eldia](https://github.com/allenjoshuamj/eldia)
-
----
-
-## Current Project
-
-### [eldia](https://github.com/allenjoshuamj/eldia)
-
-A short description of eldia goes here: what it does, the problem it solves, and who it is for.
-
-[![eldia](https://github-readme-stats.vercel.app/api/pin/?username=allenjoshuamj&repo=eldia&theme=default&hide_border=true)](https://github.com/allenjoshuamj/eldia)
-
----
-
-## Areas of Focus
-
-| Area | Topics |
-|------|--------|
-| **Quantum Mechanics** | Wave functions, Schrödinger equation, superposition, entanglement, quantum computing fundamentals |
-| **Java** | Object-oriented programming, Collections Framework, multithreading, exception handling |
-| **Data Structures & Algorithms** | Arrays, linked lists, stacks and queues, trees, graphs, recursion, dynamic programming, sorting and searching |
-
----
-
-## Technologies
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=allenjoshuamj&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allenjoshuamj&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/m-j-allen-joshua-a88894276/)
+[![Email](https://img.shields.io/badge/Email-allenjoshuamj%40gmail.com-181717?style=flat-square&logo=gmail)](mailto:allenjoshuamj@gmail.com)
+[![Live Project](https://img.shields.io/badge/Live_Demo-Eldia-1b4f7a?style=flat-square&logo=vercel)](https://eldia-theta.vercel.app/)
 
 </div>
 
 ---
 
-## Contact
+## About Me
 
-[GitHub](https://github.com/allenjoshuamj)
-<!-- · [LinkedIn](https://linkedin.com/in/your-id) -->
-<!-- · [Email](mailto:your@email.com) -->
+B.Tech Computer Engineering (Cybersecurity) undergraduate at Karunya Institute of Technology and Sciences (Expected May 2027) building full-stack web apps, REST APIs, backend task-queue dashboards, and workflow automation tools. Previously led a Smart India Hackathon team shortlisted in the internal round and serve as Senior Business Coordinator at Karunya's Entrepreneurship Cell (E-Cell).
+
+- **Languages & Core CS:** Java, JavaScript, TypeScript, SQL, HTML, CSS, Data Structures & Algorithms
+- **Web & Backend:** React, Node.js, Flask, HTMX, REST APIs, Celery, Redis
+- **Databases & Security:** PostgreSQL (RLS), Supabase (Auth, Storage), MongoDB
+- **DevOps, Tools & Automation:** Docker Compose, Linux, Git, GitHub, RPA, NLP/LLMs
+
+---
+
+## Featured Projects
+
+### [Eldia](https://github.com/allenjoshuamj/eldia) — [Live Demo](https://eldia-theta.vercel.app/)
+Full-stack manuscript archive built with **React, TypeScript, and Supabase**. Uses Supabase Auth, PostgreSQL Row Level Security (RLS), and signed-URL PDF storage for private-by-default notes.
+
+### [OrcaNet](https://github.com/allenjoshuamj/OrcaNet)
+Responsive, SPA-like bioinformatics dashboard prototype with live progress updates built with **Flask, Celery, Redis, and HTMX** (no JS framework). Containerized all services with **Docker Compose** for one-command deployment.
+
+### MediBot *(repo coming soon)*
+Voice-commanded **RPA bot** automating hospital workflows (patient registration, doctor premise coordination, and time allocation) with **NLP/LLM** operations and patient data privacy controls.
+
+---
+
+> Replace the LinkedIn badge URL once your custom vanity URL is ready.
