@@ -50,7 +50,7 @@ Docker Compose · RPA · NLP / LLMs
 
 **[OrcaNet](https://github.com/allenjoshuamj/OrcaNet)** — a bioinformatics web dashboard prototype for analyzing and visualizing deep-sea metagenomic data. Built with **Flask, Celery, Redis, and HTMX** (no JS framework), containerized with **Docker Compose** for one-command deployment.
 
-**MediBot** — a voice-commanded **RPA bot** built to automate hospital workflows (patient registration, doctor premise coordination, and time allocation) with **NLP/LLM** operations and patient data privacy controls.
+**MediBot** — a voice-commanded **RPA bot** built with **UiPath (Studio, Orchestrator, Cloud Workflows)** and **Gmail OAuth** to automate hospital workflows (patient registration, doctor premise coordination, and time allocation) with **NLP/LLM** operations and patient data privacy controls.
 
 ---
 
